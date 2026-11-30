@@ -1,10 +1,10 @@
 {
   "programa": "Setor Nota Fiscal",
-  "versao": "1.92.0",
-  "publicada_em": "2026-11-27",
+  "versao": "1.93.0",
+  "publicada_em": "2026-11-30",
   "instalador": {
-    "url": "https://github.com/RedesANA/versoes/releases/download/v1.92.0/Instalar-Setor-Nota-Fiscal-1.92.0.exe",
-    "sha256": "59e4b53c2f356ad921b968fe09491600c992375169b8000cf5d02b41c6deabd4",
-    "tamanho": 92077542
+    "url": "https://github.com/RedesANA/versoes/releases/download/v1.93.0/Instalar-Setor-Nota-Fiscal-1.93.0.exe",
+    "sha256": "2ee05f9580885f072a189cc25dd1fce136f6c85711449d6bb88a844ac90f0293",
+    "tamanho": 92108857
   }
 }
